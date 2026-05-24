@@ -21,16 +21,16 @@ export const contactFormSchema = z.object({
     'E-Commerce',
     'SEO',
     'Other',
-  ], {
-    errorMap: () => ({ message: 'Please select a service' }),
+  ] as const, {
+    message: 'Please select a service',
   }),
   budget: z.enum([
     'Under ₹25K',
     '₹25K–₹75K',
     '₹75K–₹2L',
     '₹2L+',
-  ], {
-    errorMap: () => ({ message: 'Please select a budget range' }),
+  ] as const, {
+    message: 'Please select a budget range',
   }),
   message: z
     .string()
